@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LastLink.Anticipation.API/LastLink.Anticipation.API.csproj" />
+    <Project Path="src/LastLink.Anticipation.Application/LastLink.Anticipation.Application.csproj" />
+    <Project Path="src/LastLink.Anticipation.Domain/LastLink.Anticipation.Domain.csproj" />
+    <Project Path="src/LastLink.Anticipation.Infrastructure/LastLink.Anticipation.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LastLink.Anticipation.IntegrationTests/LastLink.Anticipation.IntegrationTests.csproj" />
+    <Project Path="tests/LastLink.Anticipation.UnitTests/LastLink.Anticipation.UnitTests.csproj" />
+  </Folder>
+</Solution>

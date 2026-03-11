@@ -1,0 +1,26 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: src/LastLink.Anticipation.API/Dockerfile
+    container_name: lastlink-api
+    ports:
+      - "5000:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=DataSource=/app/data/lastlink.db
+    volumes:
+      - appdata:/app/data
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: lastlink-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+
+volumes:
+  appdata:
